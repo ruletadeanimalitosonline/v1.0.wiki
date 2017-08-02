@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="cd77e53d-22a2-4b08-9fa8-aedd10b02d1b" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/2.0-Integracion.md" afterPath="$PROJECT_DIR$/2.0-Integracion.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/3.0-Balance.md" afterPath="$PROJECT_DIR$/3.0-Balance.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/4.0-Respuestas.md" afterPath="$PROJECT_DIR$/4.0-Respuestas.md" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -27,12 +29,13 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="4.0-Respuestas.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="4.0-Respuestas.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/4.0-Respuestas.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="FIRST">
-              <first_editor relative-caret-position="17">
-                <caret line="1" column="11" lean-forward="false" selection-start-line="1" selection-start-column="11" selection-end-line="1" selection-end-column="11" />
+              <first_editor relative-caret-position="340">
+                <caret line="3" column="19" lean-forward="true" selection-start-line="3" selection-start-column="19" selection-end-line="3" selection-end-column="19" />
+                <caret line="20" column="38" lean-forward="true" selection-start-line="20" selection-start-column="38" selection-end-line="20" selection-end-column="38" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -44,8 +47,8 @@
         <entry file="file://$PROJECT_DIR$/2.0-Integracion.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="34">
-                <caret line="2" column="17" lean-forward="false" selection-start-line="2" selection-start-column="17" selection-end-line="2" selection-end-column="17" />
+              <first_editor relative-caret-position="409">
+                <caret line="180" column="3" lean-forward="true" selection-start-line="38" selection-start-column="0" selection-end-line="180" selection-end-column="3" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -53,12 +56,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="3.0-Balance.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="3.0-Balance.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="208">
-                <caret line="108" column="16" lean-forward="false" selection-start-line="108" selection-start-column="16" selection-end-line="108" selection-end-column="16" />
+              <first_editor relative-caret-position="-16">
+                <caret line="35" column="16" lean-forward="false" selection-start-line="35" selection-start-column="16" selection-end-line="35" selection-end-column="16" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -82,9 +85,9 @@
       <list>
         <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
-        <option value="$PROJECT_DIR$/4.0-Respuestas.md" />
-        <option value="$PROJECT_DIR$/3.0-Balance.md" />
         <option value="$PROJECT_DIR$/2.0-Integracion.md" />
+        <option value="$PROJECT_DIR$/3.0-Balance.md" />
+        <option value="$PROJECT_DIR$/4.0-Respuestas.md" />
       </list>
     </option>
   </component>
@@ -166,12 +169,12 @@
       <updated>1501610388408</updated>
       <workItem from="1501610390594" duration="8080000" />
       <workItem from="1501679832245" duration="5777000" />
-      <workItem from="1501686305705" duration="1134000" />
+      <workItem from="1501686305705" duration="1458000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="14991000" />
+    <option name="totallyTimeSpent" value="15315000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="-8" y="-8" width="1932" height="1066" extended-state="0" />
@@ -335,11 +338,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/4.0-Respuestas.md">
+    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="FIRST">
-          <first_editor relative-caret-position="17">
-            <caret line="1" column="11" lean-forward="false" selection-start-line="1" selection-start-column="11" selection-end-line="1" selection-end-column="11" />
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="-16">
+            <caret line="35" column="16" lean-forward="false" selection-start-line="35" selection-start-column="16" selection-end-line="35" selection-end-column="16" />
             <folding />
           </first_editor>
           <second_editor />
@@ -349,19 +352,20 @@
     <entry file="file://$PROJECT_DIR$/2.0-Integracion.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="34">
-            <caret line="2" column="17" lean-forward="false" selection-start-line="2" selection-start-column="17" selection-end-line="2" selection-end-column="17" />
+          <first_editor relative-caret-position="409">
+            <caret line="180" column="3" lean-forward="true" selection-start-line="38" selection-start-column="0" selection-end-line="180" selection-end-column="3" />
             <folding />
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
+    <entry file="file://$PROJECT_DIR$/4.0-Respuestas.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="208">
-            <caret line="108" column="16" lean-forward="false" selection-start-line="108" selection-start-column="16" selection-end-line="108" selection-end-column="16" />
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="340">
+            <caret line="3" column="19" lean-forward="true" selection-start-line="3" selection-start-column="19" selection-end-line="3" selection-end-column="19" />
+            <caret line="20" column="38" lean-forward="true" selection-start-line="20" selection-start-column="38" selection-end-line="20" selection-end-column="38" />
             <folding />
           </first_editor>
           <second_editor />
