@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="cd77e53d-22a2-4b08-9fa8-aedd10b02d1b" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md" afterPath="$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/3.0-Balance.md" afterPath="$PROJECT_DIR$/3.0-Balance.md" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -29,12 +27,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="1.0-Ruleta de Animalitos Online.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="1.0-Ruleta de Animalitos Online.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="51">
-                <caret line="3" column="7" lean-forward="false" selection-start-line="3" selection-start-column="7" selection-end-line="3" selection-end-column="7" />
+                <caret line="3" column="29" lean-forward="false" selection-start-line="3" selection-start-column="29" selection-end-line="3" selection-end-column="29" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -55,12 +53,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="3.0-Balance.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="3.0-Balance.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="FIRST">
-              <first_editor relative-caret-position="238">
-                <caret line="14" column="0" lean-forward="true" selection-start-line="14" selection-start-column="0" selection-end-line="14" selection-end-column="0" />
+              <first_editor relative-caret-position="704">
+                <caret line="53" column="41" lean-forward="false" selection-start-line="53" selection-start-column="41" selection-end-line="53" selection-end-column="41" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -92,8 +90,8 @@
         <option value="$PROJECT_DIR$/4.0-Respuestas.md" />
         <option value="$PROJECT_DIR$/2.0-Integracion.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
-        <option value="$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md" />
         <option value="$PROJECT_DIR$/3.0-Balance.md" />
+        <option value="$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md" />
       </list>
     </option>
   </component>
@@ -245,12 +243,12 @@
       <workItem from="1501679832245" duration="5777000" />
       <workItem from="1501686305705" duration="2412000" />
       <workItem from="1501693401195" duration="364000" />
-      <workItem from="1506346384899" duration="5765000" />
+      <workItem from="1506346384899" duration="6384000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="22398000" />
+    <option name="totallyTimeSpent" value="23017000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="953" y="0" width="974" height="1057" extended-state="0" />
@@ -517,11 +515,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md">
+    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="51">
-            <caret line="3" column="7" lean-forward="false" selection-start-line="3" selection-start-column="7" selection-end-line="3" selection-end-column="7" />
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="704">
+            <caret line="53" column="41" lean-forward="false" selection-start-line="53" selection-start-column="41" selection-end-line="53" selection-end-column="41" />
             <folding />
           </first_editor>
           <second_editor />
@@ -539,11 +537,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
+    <entry file="file://$PROJECT_DIR$/1.0-Ruleta de Animalitos Online.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="FIRST">
-          <first_editor relative-caret-position="238">
-            <caret line="14" column="0" lean-forward="true" selection-start-line="14" selection-start-column="0" selection-end-line="14" selection-end-column="0" />
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="51">
+            <caret line="3" column="29" lean-forward="false" selection-start-line="3" selection-start-column="29" selection-end-line="3" selection-end-column="29" />
             <folding />
           </first_editor>
           <second_editor />
